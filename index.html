@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GitHub Finder</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f2f2f2;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+    #searchBox {
+      display: flex;
+      justify-content: center;
+      margin: 20px;
+    }
+    input {
+      padding: 8px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 4px 0 0 4px;
+      outline: none;
+    }
+    button {
+      padding: 8px 15px;
+      border: none;
+      background: #007bff;
+      color: white;
+      border-radius: 0 4px 4px 0;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    #result {
+      max-width: 700px;
+      margin: auto;
+      padding: 10px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 12px 0;
+      border-radius: 5px;
+      box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      border-radius: 50%;
+      width: 100px;
+      height: 100px;
+    }
+    .card h3 {
+      margin: 10px 0;
+      color: #222;
+    }
+    .card p {
+      color: #555;
+    }
+    .card a {
+      display: inline-block;
+      margin-top: 8px;
+      color: #007bff;
+      text-decoration: none;
+    }
+    .card a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>GitHub Finder</h2>
+    <p>Student Assignment</p>
+  </header>
+
+  <div id="searchBox">
+    <input type="text" id="username" placeholder="Enter GitHub username">
+    <button onclick="findUser()">Search</button>
+  </div>
+
+  <div id="result"></div>
+
+  <script src="script.js">
+    
+  </script>
+</body>
+</html>
+    
